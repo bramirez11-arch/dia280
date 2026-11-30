@@ -6,7 +6,7 @@ font-family: 'Courier New', Courier, monospace;
    margin: 60pt;
    padding: 60pt;
    text-align: center;
-   box: shadow 5%; background-color: rgb(134, 87, 87);
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); background-color: rgb(134, 87, 87);
 
 
 }
