@@ -1,0 +1,39 @@
+@font-face {
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/Arial.ttf");
+}
+.Base {
+font-family:Arial;
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+hyphens:none;
+}
+
+.Heading_1 {
+font-weight:bold;
+font-size:1.666667em;
+text-align:center;
+}
+
+.Body {
+font-size:1.0em;
+}
+
+.Bullet_1 {
+margin-left:2em;
+text-indent:-2em;
+list-style-position:inside;
+list-style-type:disc;
+}
+
+.p1 {
+margin-top:1em;
+}
+
+.p2 {
+margin-top:1em;
+}
+

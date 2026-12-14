@@ -1,11 +1,11 @@
 @font-face {
-	font-family: Arial;
+	font-family: manrope;
 	font-style: normal;
 	font-weight: normal;
-	src: url("../font/Arial.ttf");
+	src: url("../font/manrope.ttf");
 }
 .Base {
-font-family:Arial, sans-serif;
+font-family:manrope, sans-serif;
 font-weight:normal;
 font-style:normal;
 font-size:1.0em;

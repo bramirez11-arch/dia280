@@ -1,4 +1,10 @@
 body {background-color: rgb(0, 108, 72);
+@font-face {
+	font-family: manrope;
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/manrope.ttf");
+}
 font-family: 'Courier New', Courier, monospace;
     }
 .opaqueContainer {background-color: aqua;
