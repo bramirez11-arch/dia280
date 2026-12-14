@@ -1,0 +1,52 @@
+@font-face {
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/Arial.ttf");
+}
+@font-face {
+	font-family: Georgia;
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/Georgia.ttf");
+}
+.Base {
+font-family:Arial, sans-serif;
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+hyphens:none;
+}
+
+.Heading_1 {
+font-weight:bold;
+font-size:1.666667em;
+text-align:center;
+}
+
+.Body {
+font-size:1.0em;
+}
+
+.p2 {
+line-height:0.49327;
+margin-top:1em;
+}
+
+.p1 {
+margin-top:1em;
+}
+
+.span2 {
+font-size:0.666667em;
+}
+
+.span3 {
+font-family:Georgia, serif;
+font-size:0.666667em;
+}
+
+.span1 {
+font-family:Georgia, serif;
+}
+

@@ -2,11 +2,11 @@
     scrollbar-gutter: auto !important;
 }
 body {
-    font-family: Georgia, serif;
-    font-size: var(--bs-body-font-size);
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
     font-weight: var(--bs-body-font-weight);
     line-height: var(--bs-body-line-height);
-    color: var(--bs-fg-body);
+    color:#BF6BFF;
     text-align: var(--bs-body-text-align);
     background: currentColor;
     -webkit-text-size-adjust: 100%;
@@ -19,20 +19,43 @@ body {
 }
 h1 {
     display: block;
-    font-size: 2em;
+    font-size: 48px;
     margin-block-start: 0.67em;
     margin-block-end: 0.67em;
     margin-inline-start: 0px;
     margin-inline-end: 0px;
     font-weight: bold;
     unicode-bidi: isolate;
-    color: lab(20% 0 0);
+    color: black;
+    font-family: 'Playfair Display', serif;
 }
 .h2 {
-    font-size: var(--bs-font-size-2xl);
-    color: lab(42.31% 53.24 32.23);
-    .font-family{font-family: Georgia, serif;}
+    font-size: 32px;
+    font-family: 'Playfair Display', serif;
+    color: lab(0% 0 0);
 }
-.p{color: black;}
+.h3 {
+    font-size: 24px;
+    font-family: 'Playfair Display', serif;
+    color: lab(0% 0 0);
+}
+.h4 {
+    font-size: 18px;
+    font-family: 'Playfair Display', serif;
+    color: lab(0% 0 0);
+}
 
-.font-family{font-family: Georgia, serif;}
+.link {
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.button {
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
